@@ -6,35 +6,38 @@ TopOpt 2D for phones and tablets: [App Store](https://apps.apple.com/app/topopt/
 
 TopOpt 3D for phones and tablets: [App Store](https://apps.apple.com/app/topopt-3d/id881472301) (iPhone, iPad) and [Google Play](https://play.google.com/store/apps/details?id=com.TopOpt.TopOptApp3D) (Android).
 
-## TopOpt 2D, version 3.0
+## TopOpt 2D, version 3.1
 
 Place loads and supports, and the optimized structure appears and updates in real time.
 Minimum compliance and compliant mechanisms (force inverter, gripper), extended with a local
-volume constraint for bone-like infill, a stress constraint and the robust formulation.
+volume constraint for bone-like infill, a stress constraint, an eigenvalue constraint and the
+robust formulation. The displacement view shows the deformed design.
 More, and the user guide: [Interactive 2D TopOpt App](https://www.topopt.mek.dtu.dk/apps-and-software/interactive-2d-topopt-app).
 
 | Platform | Download |
 |---|---|
-| macOS 14 or later (Apple Silicon, M1 or later) | [TopOpt2D_v3.0_macOS.zip](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.0/TopOpt2D_v3.0_macOS.zip) |
-| Windows 10/11 (64-bit) | [TopOpt2D_v3.0_Windows.zip](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.0/TopOpt2D_v3.0_Windows.zip) |
-| Linux x86_64 (double-click) | [TopOpt2D_v3.0_Linux.AppImage](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.0/TopOpt2D_v3.0_Linux.AppImage) |
-| Linux x86_64 (plain folder) | [TopOpt2D_v3.0_Linux.tar.gz](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.0/TopOpt2D_v3.0_Linux.tar.gz) |
+| macOS 14 or later (Apple Silicon, M1 or later) | [TopOpt2D_v3.1_macOS.zip](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.1/TopOpt2D_v3.1_macOS.zip) |
+| Windows 10/11 (64-bit) | [TopOpt2D_v3.1_Windows.zip](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.1/TopOpt2D_v3.1_Windows.zip) |
+| Linux x86_64 (double-click) | [TopOpt2D_v3.1_Linux.AppImage](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.1/TopOpt2D_v3.1_Linux.AppImage) |
+| Linux x86_64 (plain folder) | [TopOpt2D_v3.1_Linux.tar.gz](https://github.com/topopt/topopt-apps/releases/download/topopt2d-v3.1/TopOpt2D_v3.1_Linux.tar.gz) |
 
-## TopOpt 3D, version 3.0.1
+## TopOpt 3D, version 3.1
 
 Place loads, supports and passive regions in a box-shaped design domain, and the optimized
 structure appears and updates in real time. Minimum compliance under up to four load cases and
 compliant mechanisms (force inverter, gripper), extended with a local volume constraint for
-bone-like infill, a stress constraint, the robust formulation and min-max design. STL files can be
-imported as the design domain, and the design is exported as STL or OBJ.
+bone-like infill, a stress constraint, an eigenvalue constraint, the robust formulation and
+min-max design, in real units and materials. STL files can be imported as the design domain, and
+the design is exported as STL or OBJ. On Windows with an Nvidia card (CUDA) and on Mac (Metal)
+the solver runs on the GPU.
 More, and the user guide: [Interactive 3D TopOpt App](https://www.topopt.mek.dtu.dk/apps-and-software/interactive-3d-topopt-app).
 
 | Platform | Download |
 |---|---|
-| macOS 14 or later (Apple Silicon, M1 or later) | [TopOpt3D_v3.0.1_macOS.zip](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.0.1/TopOpt3D_v3.0.1_macOS.zip) |
-| Windows 10/11 (64-bit) | [TopOpt3D_v3.0.1_Windows.zip](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.0.1/TopOpt3D_v3.0.1_Windows.zip) |
-| Linux x86_64 (double-click) | [TopOpt3D_v3.0.1_Linux.AppImage](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.0.1/TopOpt3D_v3.0.1_Linux.AppImage) |
-| Linux x86_64 (plain folder) | [TopOpt3D_v3.0.1_Linux.tar.gz](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.0.1/TopOpt3D_v3.0.1_Linux.tar.gz) |
+| macOS 14 or later (Apple Silicon, M1 or later) | [TopOpt3D_v3.1_macOS.zip](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.1/TopOpt3D_v3.1_macOS.zip) |
+| Windows 10/11 (64-bit) | [TopOpt3D_v3.1_Windows.zip](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.1/TopOpt3D_v3.1_Windows.zip) |
+| Linux x86_64 (double-click) | [TopOpt3D_v3.1_Linux.AppImage](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.1/TopOpt3D_v3.1_Linux.AppImage) |
+| Linux x86_64 (plain folder) | [TopOpt3D_v3.1_Linux.tar.gz](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.1/TopOpt3D_v3.1_Linux.tar.gz) |
 
 Example files: [jet engine bracket](https://github.com/topopt/topopt-apps/releases/download/topopt3d-v3.0/TopOpt3D_v3.0_jet-engine-bracket.zip) (three STL files, used in the guide's tutorial).
 
@@ -45,8 +48,8 @@ Example files: [jet engine bracket](https://github.com/topopt/topopt-apps/releas
 - **Windows:** unzip and run `TopOpt2D.exe` (TopOpt 2D) or `TopOpt3D.App.exe` (TopOpt 3D) in the folder. The app is not signed yet, so Windows
   SmartScreen may warn: choose More info > Run anyway. If it reports a missing VCRUNTIME140 or
   MSVCP140 DLL, install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
-- **Linux (AppImage):** `chmod +x TopOpt2D_v3.0_Linux.AppImage` (TopOpt 3D: `TopOpt3D_v3.0.1_Linux.AppImage`), then run it.
-- **Linux (tar.gz):** `tar -xzf TopOpt2D_v3.0_Linux.tar.gz` and run `TopOpt2D` in the folder (TopOpt 3D: `TopOpt3D_v3.0.1_Linux.tar.gz` and `TopOpt3D.App`).
+- **Linux (AppImage):** `chmod +x TopOpt2D_v3.1_Linux.AppImage` (TopOpt 3D: `TopOpt3D_v3.1_Linux.AppImage`), then run it.
+- **Linux (tar.gz):** `tar -xzf TopOpt2D_v3.1_Linux.tar.gz` and run `TopOpt2D` in the folder (TopOpt 3D: `TopOpt3D_v3.1_Linux.tar.gz` and `TopOpt3D.App`).
 
 All versions: [releases](https://github.com/topopt/topopt-apps/releases).
 
